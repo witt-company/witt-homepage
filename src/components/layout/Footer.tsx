@@ -5,9 +5,10 @@ import type { Dictionary } from "@/i18n/types";
 type FooterProps = {
   contact: Dictionary["contact"];
   footer: Dictionary["footer"];
+  locale: string;
 };
 
-export function Footer({ contact, footer }: FooterProps) {
+export function Footer({ contact, footer, locale }: FooterProps) {
   const year = new Date().getFullYear();
 
   return (
@@ -38,7 +39,10 @@ export function Footer({ contact, footer }: FooterProps) {
             <ul className="space-y-2">
               {contact.quickLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className="transition hover:text-white">
+                  <a
+                    href={`/${locale}${link.href}`}
+                    className="transition hover:text-white"
+                  >
                     {link.label}
                   </a>
                 </li>

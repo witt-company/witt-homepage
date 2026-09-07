@@ -8,7 +8,8 @@
     "services": "Services",
     "technology": "Technology",
     "clients": "Clients",
-    "contact": "Contact"
+    "contact": "Contact",
+    "research": "Research"
   },
   "hero": {
     "eyebrow": "Smart Energy ICT Solution Provider",
@@ -112,8 +113,108 @@
       { "label": "About", "href": "#about" },
       { "label": "Services", "href": "#services" },
       { "label": "Technology", "href": "#technology" },
+      { "label": "Research", "href": "/research" },
       { "label": "Contact", "href": "#contact" }
     ]
+  },
+  "research": {
+    "meta": {
+      "title": "Local DX Convergence Institute | WITT Co., Ltd.",
+      "description": "WITT's Local DX Convergence Institute connects energy technology, smart tourism, and local talent."
+    },
+    "hero": {
+      "breadcrumb": "R&D",
+      "title": "Local DX Convergence Institute",
+      "tagline": "Connecting energy technology, smart tourism, and local talent to build a sustainable regional future."
+    },
+    "tabs": [
+      { "id": "research-vision", "label": "Vision" },
+      { "id": "research-org", "label": "Organization" },
+      { "id": "research-domains", "label": "Research Areas" },
+      { "id": "research-model", "label": "Research Model" },
+      { "id": "research-cta", "label": "Collaboration" }
+    ],
+    "vision": {
+      "heading": "A DX Hub for Regional–Technology Synergy",
+      "body": "By connecting Energy × Tourism × Local through AI and data, we understand the region's energy flows and people's movement as data, and transform them into new regional value through tourism content and education."
+    },
+    "org": {
+      "heading": "Institute Organization",
+      "subtitle": "We research technology, realize it as content, and spread it across the region.",
+      "ceo": "CEO",
+      "director": "Institute Director",
+      "branches": [
+        "Smart Energy Research Center",
+        "Smart Tourism Content Center",
+        "Local Tourism Service Academy"
+      ]
+    },
+    "domains": {
+      "heading": "Core Research & Business Areas",
+      "subtitle": "We run technology development, tourism service implementation, and local talent cultivation as a single virtuous cycle.",
+      "items": [
+        {
+          "category": "Green Energy & Infrastructure",
+          "title": "Smart Energy Research Center",
+          "points": [
+            "Energy data collection based on Smart Metering (AMI)",
+            "BLE·IoT-based smart plugs and energy sensor research",
+            "Energy usage pattern analysis for retail and tourism facilities",
+            "AI-based energy demand forecasting",
+            "Peak shaving and energy efficiency",
+            "Distributed energy, VPP, and microgrid research",
+            "Linking EV charging infrastructure with tourism services",
+            "Regional carbon-neutral and energy-saving model development"
+          ]
+        },
+        {
+          "category": "Smart Tour & Big Data",
+          "title": "Smart Tourism Content Center",
+          "points": [
+            "GPS/LBS-based automatic audio tour guidance",
+            "Discovering local history, culture, and lifestyle stories",
+            "Producing tourism audio, video, and short-form content",
+            "AI-based personalized travel course recommendations",
+            "Analysis of visitor movement and dwell-time data",
+            "Connecting local shops, restaurants, lodging, and experiences",
+            "Developing festivals, night tourism, and themed courses",
+            "UX research for seniors and the digitally underserved",
+            "Multilingual tourism content development"
+          ]
+        },
+        {
+          "category": "Education & Field Hospitality",
+          "title": "Local Tourism Service Academy",
+          "points": [
+            "Cultivating local tourism service personnel",
+            "Digital competency training for cultural tourism interpreters",
+            "Smart tourism and digital marketing training for local merchants",
+            "Nurturing tourism content planners and storytellers",
+            "Training young local creators",
+            "Local resident story-discovery workshops",
+            "Tourism service CS and hospitality training",
+            "AI and digital tourism application training",
+            "On-site validation of tourism services",
+            "Commissioned training for local governments and tourism foundations"
+          ]
+        }
+      ]
+    },
+    "model": {
+      "badge": "WITT RESEARCH MODEL",
+      "title": "Research → Service → Regional Diffusion",
+      "desc": "A structure where each center's outcomes are not siloed but flow into a single Local DX platform and regional validation.",
+      "steps": [
+        { "title": "Smart Energy Research", "body": "Power·IoT·Energy Data" },
+        { "title": "Smart Tourism Service", "body": "GPS·AI·Content·Commerce" },
+        { "title": "Education·Field Diffusion", "body": "Residents·Merchants·Guides·Local Talent" }
+      ]
+    },
+    "cta": {
+      "heading": "Researching the region's future, together.",
+      "body": "The Local DX Convergence Institute always welcomes regional innovation validation projects, government R&D initiatives, and smart tourism development partnerships.",
+      "button": "Inquire about R&D Collaboration"
+    }
   },
   "footer": {
     "copyright": "WITT Co., Ltd. All rights reserved."

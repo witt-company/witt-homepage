@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
 
 import { LocaleSwitcher } from "@/components/layout/LocaleSwitcher";
@@ -10,6 +11,7 @@ import { Logo } from "@/components/ui/Logo";
 import type { Dictionary } from "@/i18n/types";
 
 const NAV_ITEMS: { key: keyof Dictionary["nav"]; href: string }[] = [
+  { key: "research", href: "/research" },
   { key: "about", href: "#about" },
   { key: "services", href: "#services" },
   { key: "technology", href: "#technology" },
@@ -41,7 +43,14 @@ export function Header({ nav, locale }: HeaderProps) {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const solid = scrolled || open;
+  const pathname = usePathname();
+  const isHome = pathname === `/${locale}`;
+  const solid = scrolled || open || !isHome;
+
+  const hrefFor = (href: string) => {
+    if (href.startsWith("#")) return isHome ? href : `/${locale}${href}`;
+    return `/${locale}${href}`;
+  };
 
   return (
     <header
@@ -72,7 +81,7 @@ export function Header({ nav, locale }: HeaderProps) {
                 {NAV_ITEMS.map((item) => (
                   <li key={item.key}>
                     <a
-                      href={item.href}
+                      href={hrefFor(item.href)}
                       className={`rounded-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 ${
                         solid
                           ? "text-zinc-600 hover:text-primary focus-visible:outline-primary"
@@ -89,7 +98,7 @@ export function Header({ nav, locale }: HeaderProps) {
             <div className="hidden items-center gap-4 md:flex">
               <LocaleSwitcher tone={solid ? "dark" : "light"} />
               <Button
-                href="#contact"
+                href={hrefFor("#contact")}
                 size="sm"
                 variant={solid ? "primary" : "inverse"}
               >
@@ -124,7 +133,7 @@ export function Header({ nav, locale }: HeaderProps) {
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.key}
-                href={item.href}
+                href={hrefFor(item.href)}
                 onClick={() => setOpen(false)}
                 className="rounded-md px-2 py-2 text-base font-medium text-zinc-700 transition hover:bg-zinc-50 hover:text-primary focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary"
               >
@@ -136,7 +145,7 @@ export function Header({ nav, locale }: HeaderProps) {
               onClick={() => setOpen(false)}
             >
               <LocaleSwitcher tone="dark" />
-              <Button href="#contact" size="sm">
+              <Button href={hrefFor("#contact")} size="sm">
                 {nav.contact}
               </Button>
             </div>

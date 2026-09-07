@@ -87,7 +87,7 @@ export default async function RootLayout({
       <body className="flex min-h-full flex-col">
         <Header nav={dict.nav} locale={locale} />
         {children}
-        <Footer contact={dict.contact} footer={dict.footer} />
+        <Footer contact={dict.contact} footer={dict.footer} locale={locale} />
         <ScrollToTop label={locale === "ko" ? "맨 위로" : "Back to top"} />
         <Toaster richColors position="top-center" />
       </body>
