@@ -3,6 +3,7 @@ type Item = { title: string; body: string };
 type ResearchDomain = {
   category: string; // 영문 카테고리 태그 (예: "Green Energy & Infrastructure")
   title: string; // 센터명
+  summary: string; // 센터 한 줄 설명
   points: string[]; // 세부 R&D 항목
 };
 

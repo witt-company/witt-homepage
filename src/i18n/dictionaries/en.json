@@ -110,10 +110,10 @@
       "address": "111, 747 Bitgaram-ro, Naju-si, Jeollanam-do, Republic of Korea"
     },
     "quickLinks": [
+      { "label": "Research", "href": "/research" },
       { "label": "About", "href": "#about" },
       { "label": "Services", "href": "#services" },
       { "label": "Technology", "href": "#technology" },
-      { "label": "Research", "href": "/research" },
       { "label": "Contact", "href": "#contact" }
     ]
   },
@@ -123,7 +123,7 @@
       "description": "WITT's Local DX Convergence Institute connects energy technology, smart tourism, and local talent."
     },
     "hero": {
-      "breadcrumb": "R&D",
+      "breadcrumb": "Research",
       "title": "Local DX Convergence Institute",
       "tagline": "Connecting energy technology, smart tourism, and local talent to build a sustainable regional future."
     },
@@ -156,6 +156,7 @@
         {
           "category": "Green Energy & Infrastructure",
           "title": "Smart Energy Research Center",
+          "summary": "From metering technology that captures energy data to AI demand forecasting and distributed energy operations, we research energy efficiency at the regional scale.",
           "points": [
             "Energy data collection based on Smart Metering (AMI)",
             "BLE·IoT-based smart plugs and energy sensor research",
@@ -170,6 +171,7 @@
         {
           "category": "Smart Tour & Big Data",
           "title": "Smart Tourism Content Center",
+          "summary": "We build location-based tour guidance and local story content, then analyse visitor movement data to connect it with local commerce.",
           "points": [
             "GPS/LBS-based automatic audio tour guidance",
             "Discovering local history, culture, and lifestyle stories",
@@ -185,6 +187,7 @@
         {
           "category": "Education & Field Hospitality",
           "title": "Local Tourism Service Academy",
+          "summary": "We train cultural interpreters, local merchants, and young creators to use digital tools, and apply that training in the field.",
           "points": [
             "Cultivating local tourism service personnel",
             "Digital competency training for cultural tourism interpreters",

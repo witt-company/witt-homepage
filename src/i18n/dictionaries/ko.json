@@ -109,10 +109,10 @@
       "address": "전라남도 나주시 빛가람로 747, 111"
     },
     "quickLinks": [
+      { "label": "연구소", "href": "/research" },
       { "label": "회사 소개", "href": "#about" },
       { "label": "핵심 서비스", "href": "#services" },
       { "label": "기술력", "href": "#technology" },
-      { "label": "연구소", "href": "/research" },
       { "label": "문의하기", "href": "#contact" }
     ]
   },
@@ -122,7 +122,7 @@
       "description": "에너지 기술과 스마트관광, 지역 인재를 연결하는 (주)윗트 로컬DX융합연구소"
     },
     "hero": {
-      "breadcrumb": "연구개발(R&D)",
+      "breadcrumb": "연구소",
       "title": "로컬DX융합연구소",
       "tagline": "에너지 기술과 스마트관광, 지역 인재를 연결하여 지속가능한 지역의 미래를 만들어 가겠습니다."
     },
@@ -155,6 +155,7 @@
         {
           "category": "Green Energy & Infrastructure",
           "title": "스마트 에너지 연구센터",
+          "summary": "에너지 데이터를 수집하는 계측 기술부터 AI 수요예측과 분산에너지 운영까지, 지역 단위 에너지 효율화를 연구합니다.",
           "points": [
             "Smart Metering AMI 기반 에너지 데이터 수집",
             "BLE·IoT 기반 스마트플러그 및 에너지 센서 연구",
@@ -169,6 +170,7 @@
         {
           "category": "Smart Tour & Big Data",
           "title": "스마트관광 콘텐츠센터",
+          "summary": "위치 기반 관광안내와 지역 스토리 콘텐츠를 만들고, 관광객 이동 데이터를 분석해 지역 상권과 연결합니다.",
           "points": [
             "GPS/LBS 기반 자동 음성 관광안내",
             "지역 역사·문화·생활 스토리 발굴",
@@ -184,6 +186,7 @@
         {
           "category": "Education & Field Hospitality",
           "title": "로컬관광서비스교육원",
+          "summary": "관광 현장의 해설사와 상인, 청년 크리에이터가 디지털 도구를 활용하도록 교육하고 현장에 적용합니다.",
           "points": [
             "로컬 관광서비스 인력 양성",
             "문화관광해설사 디지털 역량 교육",

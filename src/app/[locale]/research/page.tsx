@@ -61,7 +61,7 @@ export default async function ResearchPage({
       <ResearchTabs tabs={r.tabs} />
       <ResearchVision content={r.vision} />
       <ResearchOrgChart content={r.org} />
-      <ResearchDomains content={r.domains} />
+      <ResearchDomains content={r.domains} locale={locale} />
       <ResearchModel content={r.model} />
       <ResearchCTA content={r.cta} locale={locale} />
     </main>
