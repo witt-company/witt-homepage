@@ -17,7 +17,7 @@ export function Hero({ content }: HeroProps) {
       />
 
       <Container className="relative z-10 pb-32 text-white sm:pb-36">
-        <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
+        <h1 className="max-w-3xl text-4xl font-semibold tracking-tight [text-shadow:0_2px_14px_rgba(0,0,0,0.55)] sm:text-5xl md:text-6xl">
           {content.title}
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/90">

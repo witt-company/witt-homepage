@@ -92,8 +92,8 @@ export function HeroBackground({ pauseLabel, playLabel }: HeroBackgroundProps) {
         </video>
       )}
 
-      {/* 4) 어두운 오버레이 */}
-      <div className="absolute inset-0 bg-black/40" />
+      {/* 4) 하단 그라디언트 — 큰 글씨 가독성용. 상단 55%는 영상 그대로 */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 via-30% to-transparent to-60%" />
 
       {/* 5) 재생/일시정지 + 프로그레스 */}
       {showVideo && ready && (
