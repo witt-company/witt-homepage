@@ -57,7 +57,7 @@ export default async function ResearchPage({
 
   return (
     <main className="flex-1">
-      <ResearchHero content={r.hero} locale={locale} />
+      <ResearchHero content={r.hero} />
       <ResearchTabs tabs={r.tabs} />
       <ResearchVision content={r.vision} />
       <ResearchOrgChart content={r.org} />

@@ -9,7 +9,7 @@
     "technology": "Technology",
     "clients": "Clients",
     "contact": "Contact",
-    "research": "Research"
+    "research": "Local DX Institute"
   },
   "hero": {
     "eyebrow": "Smart Energy ICT Solution Provider",
@@ -110,7 +110,7 @@
       "address": "111, 747 Bitgaram-ro, Naju-si, Jeollanam-do, Republic of Korea"
     },
     "quickLinks": [
-      { "label": "Research", "href": "/research" },
+      { "label": "Local DX Institute", "href": "/research" },
       { "label": "About", "href": "#about" },
       { "label": "Services", "href": "#services" },
       { "label": "Technology", "href": "#technology" },
@@ -123,7 +123,7 @@
       "description": "WITT's Local DX Convergence Institute connects energy technology, smart tourism, and local talent."
     },
     "hero": {
-      "breadcrumb": "Research",
+      "breadcrumb": "Local DX Institute",
       "title": "Local DX Convergence Institute",
       "tagline": "Connecting energy technology, smart tourism, and local talent to build a sustainable regional future."
     },

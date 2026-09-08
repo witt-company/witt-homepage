@@ -9,7 +9,7 @@
     "technology": "기술력",
     "clients": "고객사",
     "contact": "문의하기",
-    "research": "연구소"
+    "research": "로컬DX융합연구소"
   },
   "hero": {
     "eyebrow": "Smart Energy ICT Solution Provider",
@@ -109,7 +109,7 @@
       "address": "전라남도 나주시 빛가람로 747, 111"
     },
     "quickLinks": [
-      { "label": "연구소", "href": "/research" },
+      { "label": "로컬DX융합연구소", "href": "/research" },
       { "label": "회사 소개", "href": "#about" },
       { "label": "핵심 서비스", "href": "#services" },
       { "label": "기술력", "href": "#technology" },
@@ -122,7 +122,7 @@
       "description": "에너지 기술과 스마트관광, 지역 인재를 연결하는 (주)윗트 로컬DX융합연구소"
     },
     "hero": {
-      "breadcrumb": "연구소",
+      "breadcrumb": "로컬DX융합연구소",
       "title": "로컬DX융합연구소",
       "tagline": "에너지 기술과 스마트관광, 지역 인재를 연결하여 지속가능한 지역의 미래를 만들어 가겠습니다."
     },
