@@ -46,7 +46,7 @@ export type Dictionary = {
       success: string;
       error: string;
     };
-    info: { phone: string; email: string; address: string };
+    info: { email: string; address: string };
     quickLinks: { label: string; href: string }[];
   };
   research: {

@@ -104,9 +104,8 @@
       "error": "전송에 실패했어요. 잠시 후 다시 시도해 주세요."
     },
     "info": {
-      "phone": "010-6850-7890",
       "email": "witt.tour@gmail.com",
-      "address": "전라남도 나주시 빛가람로 747, 111"
+      "address": "전남광주통합특별시 나주시 교육길 13, 스마트파크 지식산업센터 D-1동 504호"
     },
     "quickLinks": [
       { "label": "로컬DX융합연구소", "href": "/research" },

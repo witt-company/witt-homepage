@@ -105,9 +105,8 @@
       "error": "Something went wrong. Please try again in a moment."
     },
     "info": {
-      "phone": "010-6850-7890",
       "email": "witt.tour@gmail.com",
-      "address": "111, 747 Bitgaram-ro, Naju-si, Jeollanam-do, Republic of Korea"
+      "address": "Room 504, Building D-1, Smart Park Knowledge Industry Center, 13 Gyoyuk-gil, Naju-si, Jeonnam-Gwangju Integrated Special City, Republic of Korea"
     },
     "quickLinks": [
       { "label": "Local DX Institute", "href": "/research" },
